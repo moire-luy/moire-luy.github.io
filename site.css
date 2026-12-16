@@ -135,6 +135,18 @@ h1 span {
   color: var(--text);
   text-wrap: pretty;
 }
+.lede:lang(ko) .clause {
+  display: block;
+  letter-spacing: -0.012em;
+}
+/* Labelkeep groups stay together while they fit on a line. */
+.lede:lang(ko) .lk-custom,
+.lk-size {
+  display: inline-block;
+  vertical-align: top;
+  max-inline-size: 100%;
+  overflow-wrap: anywhere;
+}
 .primary {
   display: inline-flex;
   align-items: center;
@@ -263,6 +275,7 @@ h3 {
   line-height: 1.45;
 }
 .label b {
+  line-height: 1.25;
   background: #cfdbff;
   color: var(--blue);
   font-weight: 550;
