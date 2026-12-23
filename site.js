@@ -3,7 +3,7 @@ let current = 0,
   url,
   en = new URLSearchParams(location.search).get('lang') === 'en';
 const names = [
-  ['푸른 곡선들이 교차하며 둥글게 접힌 직물', 'A twisted loop of cobalt threads'],
+  ['푸른 곡선들이 교차하며 둥글게 접힌 직물', 'A twisted loop of blue threads'],
   ['물결처럼 위아래로 접힌 푸른 천', 'A length of blue cloth folded in waves'],
   ['비틀린 네 귀퉁이가 안쪽으로 겹치는 선 무늬', 'Four corners twist into one another'],
 ];
@@ -17,7 +17,6 @@ function show(n) {
   url = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }));
   get('save').href = url;
   get('save').download = 'fold-0' + (current + 1) + '.svg';
-  get('title').textContent = 'Fold Study 0' + (current + 1);
   get('number').textContent = current + 1 + ' / 3';
   if (!initial && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     get('plate').animate(

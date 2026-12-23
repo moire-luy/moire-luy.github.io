@@ -50,7 +50,7 @@ function foldStudy(index) {
     )
     .join('\n');
   return (
-    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" fill="none" stroke="#1237ce" stroke-width="1.55" stroke-linejoin="round">\n' +
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" fill="none" stroke="#015aa0" stroke-width="1.55" stroke-linejoin="round">\n' +
     paths +
     '\n</svg>'
   );
