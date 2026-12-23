@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'Moire Sans';
-  src: url(moire-sans.woff2) format('woff2');
+  src: url(moire-sans.woff2?v=3) format('woff2');
   font-weight: 45 920;
   font-display: swap;
 }

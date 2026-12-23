@@ -3,9 +3,9 @@ let current = 0,
   url,
   en = new URLSearchParams(location.search).get('lang') === 'en';
 const names = [
-  ['푸른 곡선들이 교차하며 둥글게 접힌 직물', 'A twisted loop of blue threads'],
+  ['푸른 곡선을 겹쳐 그린, 둥글게 접힌 천', 'A twisted loop of blue threads'],
   ['물결처럼 위아래로 접힌 푸른 천', 'A length of blue cloth folded in waves'],
-  ['비틀린 네 귀퉁이가 안쪽으로 겹치는 선 무늬', 'Four corners twist into one another'],
+  ['네 귀퉁이가 안쪽으로 비틀려 겹친 푸른 천', 'Four corners twist into one another'],
 ];
 function show(n) {
   const initial = !url;
